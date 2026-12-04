@@ -1,6 +1,6 @@
 {
     "name": "ksfraser/ksf-forms",
-    "description": "Form builder library with CF7 integration",
+    "description": "DEPRECATED — Form builder library with CF7 integration. Use ksfraser/ksf-formbuilder instead.",
     "type": "library",
     "license": "MIT",
     "keywords": [

@@ -5,6 +5,10 @@
  * @package Ksfraser\Forms\Entity
  * @author KSFII
  * @license MIT
+ * @deprecated 1.0.0 Use ksfraser\FormBuilder\Dto\FormDto and
+ *   ksfraser\FormBuilder\Dto\FormFieldDto from ksfraser/ksf-formbuilder instead.
+ *   This package requires PHP ^8.1 and is built around WordPress CF7;
+ *   neither is part of the KSF FrontAccounting stack.
  */
 
 declare(strict_types=1);
